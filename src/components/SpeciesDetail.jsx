@@ -171,10 +171,10 @@ function SpeciesDetail({ prediction, croppedImages }) {
         <h3 className="speciesDetail__mapHeading" id="map-heading">
           {t("distribution_title")}
         </h3>
-        {prediction.scientificNameID ? (
+        {prediction.mapUrl ? (
           <img
             className="speciesDetail__mapImage"
-            src={`https://artskart.artsdatabanken.no/appapi/api/raster/distribution/?BBOX=-350770,6400000,1100000,9000000&height=800&width=500&ScientificNameId=${prediction.scientificNameID}`}
+            src={prediction.mapUrl}
             alt={t("web_map_alt", { name: lowerName })}
             loading="lazy"
           />
